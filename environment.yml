@@ -1,0 +1,10 @@
+name: xcube-sh
+
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - xcube >=0.8.0
+  - oauthlib >=3.0
+  - requests-oauthlib >=1.3
